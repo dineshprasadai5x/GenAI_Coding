@@ -1,7 +1,7 @@
-git status        # What changed?
-git diff          # See line-by-line changes
-git add .         # Stage changes
-git diff --staged # See exactly what will be committed
+git status        - What changed?
+git diff          - See line-by-line changes
+git add .         - Stage changes
+git diff --staged - See exactly what will be committed
 
     🎮 Useful Keys Inside That Screen
             Key	What it does
