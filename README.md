@@ -1,2 +1,1 @@
-# GenAI_Code 
-## this is test
+# GenAI_Code
